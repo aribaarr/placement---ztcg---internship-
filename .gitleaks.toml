@@ -1,0 +1,11 @@
+title = "placement-ztcg-internship"
+
+[allowlist]
+description = "Allow fake example secrets for demo"
+paths = ['''.*example.*''']
+
+[[rules]]
+id = "aws-access-key"
+description = "AWS Access Key"
+regex = '''AKIA[0-9A-Z]{16}'''
+tags = ["key", "AWS"]
